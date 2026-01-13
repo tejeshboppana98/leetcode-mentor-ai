@@ -1,0 +1,1 @@
+Identify the core algorithmic pattern in the problem.
